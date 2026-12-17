@@ -1,0 +1,32 @@
+/* Adapté de Start Bootstrap Resume (licence MIT) */
+:root { --sombre: #343a40; --accent: #bd5d38; }
+body { font-family: "Source Sans 3", sans-serif; font-size: 1.1rem; padding-top: 4rem; }
+h1, h2, h3, .navbar-brand { font-family: "Chakra Petch", sans-serif; color: var(--sombre); }
+h1 { font-size: clamp(2.5rem, 8vw, 5rem); }
+h2 { margin-bottom: 1.5rem; }
+h3 { font-size: 1.4rem; margin-top: 1.5rem; }
+a { color: var(--accent); }
+#sideNav { background: var(--accent); padding: .75rem 1rem; }
+#sideNav .navbar-brand { color: #fff; }
+#sideNav .nav-link.active { color: #fff; text-decoration: underline; }
+section { padding: 3rem 1.5rem; max-width: 60rem; border-bottom: 1px solid #dee2e6; }
+.comp { display: block; height: 100%; padding: 1rem; border-top: .4rem solid var(--accent); background: #f8f9fa; color: #212529; text-decoration: none; }
+.comp h3 { margin-top: 0; }
+.comp:hover, .comp:focus { background: #e9ecef; }
+footer { padding: 1.5rem; }
+@media (min-width: 992px) {
+    body { padding-top: 0; padding-left: 17rem; }
+    #sideNav { flex-direction: column; justify-content: center; width: 17rem; height: 100vh; }
+    #sideNav .navbar-collapse { flex-grow: 0; }
+    #sideNav .navbar-nav { flex-direction: column; text-align: center; }
+    .img-profile { width: 10rem; height: 10rem; object-fit: cover; margin-bottom: 1rem; border: .4rem solid rgba(255,255,255,.3); }
+    section, footer { padding-left: 3rem; padding-right: 3rem; }
+}
+/* Style d'origine */
+body { font-family: "Mulish", sans-serif; color: #6c757d; line-height: 1.65; }
+h1, h2, h3, .navbar-brand { font-family: "Saira Extra Condensed", sans-serif; font-weight: 700; text-transform: uppercase; }
+h1 { font-size: clamp(3.5rem, 11vw, 6rem); line-height: 1; }
+h2 { font-size: 3.5rem; }
+h3 { font-size: 2rem; }
+#sideNav .nav-link { font-weight: 800; text-transform: uppercase; }
+a { text-decoration: none; }
